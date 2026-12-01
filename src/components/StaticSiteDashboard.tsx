@@ -650,7 +650,11 @@ const RequestIndexContent: StageContent = ({ openPanel }) => {
             "Choose the page from your Roam Graph that will serve as your home page"
           }
         />
-        <PageInput value={value} setValue={setValue} />
+        <PageInput
+          value={value}
+          setValue={setValue}
+          autoSelectFirstOption={false}
+        />
       </Label>
       <ServiceNextButton onClick={onSubmit} disabled={!value} />
     </div>
@@ -945,6 +949,7 @@ const RequestFiltersContent: StageContent = ({ openPanel }) => {
               {f.text === "TAGGED WITH" ? (
                 <PageInput
                   value={f.children?.[0]?.text}
+                  autoSelectFirstOption={false}
                   setValue={(text) =>
                     setFilters(
                       filters.map((filter) =>
@@ -2186,6 +2191,7 @@ const RequestPluginsContent: StageContent = ({ openPanel }) => {
                                 <PageInput
                                   value={activeValue}
                                   setValue={setActiveValue}
+                                  autoSelectFirstOption={false}
                                   showButton={multi}
                                   onConfirm={multi && onConfirm}
                                 />
@@ -2848,6 +2854,7 @@ const RequestSharingContent: StageContent = ({ openPanel }) => {
               <AutocompleteInput
                 value={newUser}
                 setValue={setNewUser}
+                autoSelectFirstOption={false}
                 placeholder="Enter email..."
                 options={userOptions}
               />
