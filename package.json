@@ -36,7 +36,7 @@
     "randomstring": "^1.2.1",
     "react-codemirror2": "^8.0.0",
     "react-icons": "^4.3.1",
-    "roamjs-components": "^0.82.11",
+    "roamjs-components": "^0.91.0",
     "uuid": "^8.3.2"
   },
   "devDependencies": {
